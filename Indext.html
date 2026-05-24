@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Munguía</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#111;
+    overflow:hidden;
+}
+
+/* CONTENEDOR */
+
+.hero{
+    position:relative;
+    width:100%;
+    height:100vh;
+}
+
+/* IMAGEN */
+
+.hero img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+/* PUERTAS CLICKABLES */
+
+.puerta{
+    position:absolute;
+    top:8%;
+    width:28%;
+    height:78%;
+    border-radius:12px;
+    transition:transform .25s ease;
+}
+
+/* PUERTA IZQUIERDA */
+
+.izquierda{
+    left:18%;
+}
+
+/* PUERTA DERECHA */
+
+.derecha{
+    right:18%;
+}
+
+/* EFECTO ZOOM */
+
+.puerta:hover{
+    transform:scale(1.02);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+
+    <!-- IMAGEN -->
+    <img src="encabezado-munguia.jpg" alt="Munguía">
+
+    <!-- ABOGADOS -->
+    <a href=https://www.abogadosmunguia.com.mx/abogados-munguía
+       class="puerta izquierda">
+    </a>
+
+    <!-- CONSULTORES -->
+    <a href=https://www.abogadosmunguia.com.mx/munguía-consultores
+       class="puerta derecha">
+    </a>
+
+</div>
+
+</body>
+
+</html>
